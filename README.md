@@ -1,7 +1,4 @@
-# Vôlei Pro - Site Full Stack
-
-Este é um projeto completo de um site sobre vôlei, desenvolvido com Node.js, Express e MongoDB.
-
+# Vôlei Pro 
 ## 🚀 Funcionalidades
 
 - **Home**: Banner motivacional e informações gerais.
